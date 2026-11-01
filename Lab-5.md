@@ -1,6 +1,6 @@
 # แลป 5: เพิ่มสารบัญบรรทัดเดียว มันเรียกเครื่องมือเอง
 
-เครื่องมือ: **Google AI Studio**  ·  อยู่ในสไลด์หน้า 24
+เครื่องมือ: Google AI Studio  ·  อยู่ในสไลด์หน้า 24
 
 ## ขั้นตอน
 
@@ -13,7 +13,7 @@
 
 ## ข้อความที่ต้องวาง
 
-**Function declaration (วางใน Code Editor)**
+Function declaration (วางใน Code Editor):
 
 ```text
 [{"name": "read_skill", "description": "อ่านคู่มือเฉพาะงาน (skill) ทั้งเล่มจากชั้นหนังสือของทีม ใช้เมื่อสารบัญใน System instructions มีคู่มือที่ตรงกับงานที่ได้รับ ต้องเรียกก่อนเริ่มทำงานนั้น", "parameters": {"type": "object", "properties": {"name": {"type": "string", "description": "ชื่อคู่มือตามสารบัญ เช่น gpa-app"}}, "required": ["name"]}}]
@@ -33,6 +33,4 @@ Function declaration จะติดอยู่กับ AI Studio ข้าม
 
 *AI Studio (1 พ.ย. 2026) เรียก read_skill พร้อม argument gpa-app ที่ 380 token แล้วเปิดกล่อง Enter a function response รอให้พี่ส่งเล่ม*
 
----
-
-← [แลป 4](Lab-4)  ·  [หน้าแรก](Home)  ·  [แลป 6](Lab-6) →
+ก่อนหน้า: [แลป 4](Lab-4)  ·  [หน้าแรก](Home)  ·  ถัดไป: [แลป 6](Lab-6)

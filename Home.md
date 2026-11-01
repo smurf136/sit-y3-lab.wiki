@@ -4,7 +4,7 @@
 
 ในชั่วโมงบรรยาย ผู้สอนรัน demo ให้ดูไว ๆ หน้านี้คือลำดับขั้นของทุก demo ให้ทำตามเองหลังจบ หรือใช้คู่กับ workshop ตอนบ่าย ทำเรียงตามเลข เพราะแลปหลังใช้แชทจากแลปก่อน แต่ละแลปไม่เกิน 10 นาที
 
-📦 [โหลด gpa-team.zip](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/gpa-team.zip)  (ใช้ตั้งแต่แลป 7)
+[โหลด gpa-team.zip](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/gpa-team.zip) ใช้ตั้งแต่แลป 7
 
 ## เริ่มที่นี่
 
@@ -32,7 +32,5 @@
 ## [ขั้น 5: Harness](Step-5)  ·  คุมให้ไว้ใจได้
 
 - [แลป 8: ดูมันลบโดยไม่ถาม แล้วตั้งเบรกเอง](Lab-8)  ·  Antigravity IDE · ราว 3 นาที
-
----
 
 บทเรียนหน้าเดียวและสไลด์: ขอลิงก์จากผู้สอน  ·  Agent, Skill, Harness  ·  SIT KMUTT ปี 3  ·  Innovasive

@@ -1,6 +1,6 @@
 # แลป 7: โฟลเดอร์ gpa-team มี 2 ไฟล์ ไม่มี code สักบรรทัด
 
-เครื่องมือ: **Antigravity IDE**  ·  เวลา: ราว 4 นาที  ·  อยู่ในสไลด์หน้า 31
+เครื่องมือ: Antigravity IDE  ·  เวลา: ราว 4 นาที  ·  อยู่ในสไลด์หน้า 31
 
 โครงโฟลเดอร์ที่ใช้:
 
@@ -16,7 +16,7 @@ gpa-team/
 ## ขั้นตอน
 
 1. โหลด gpa-team.zip จาก guidebook แตก zip แล้วเปิด Antigravity IDE (ตัวที่ชื่อ Antigravity IDE ไม่ใช่แอป Antigravity ตัวใหญ่) กด Open Folder เลือก gpa-team
-2. กล่อง Do you trust the authors of the files in this folder? กด Yes, I trust the authors  ·  นี่คือด่านแรกของ harness จำไว้
+2. กล่อง Do you trust the authors of the files in this folder? กด Yes, I trust the authors กล่องนี้คือ guardrail ตัวแรกที่เจอ ขั้น 5 จะกลับมาพูดถึง
 3. ดูว่ามีแค่ AGENTS.md (กติกาแผ่นเดิม) และ .agents/skills/gpa-app/SKILL.md (เล่มเดิม) แล้วเปิด agent panel ขวามือ เลือก Gemini 3.8 Flash
 4. พิมพ์ประโยคด้านล่าง แล้วปล่อยมือ ไม่ต้องพิมพ์อะไรอีก
 5. กล่องขออนุญาตเด้งเป็นตัวเลือก 1 ถึง 4 ให้เลือก 1 Yes, allow this time แล้ว Submit แต่นับไว้ว่าเด้งกี่ครั้ง
@@ -24,7 +24,7 @@ gpa-team/
 
 ## ข้อความที่ต้องวาง
 
-**ข้อความ**
+ข้อความ:
 
 ```text
 เขียน app คำนวณ GPA แบบ command line ด้วย Python
@@ -47,7 +47,7 @@ gpa-team/
 
 ## ถามตัวเอง
 
-**ใครสั่งให้มันเปิด SKILL.md**
+ใครสั่งให้มันเปิด SKILL.md
 
 ## ภาพจริงจากการรัน
 
@@ -59,6 +59,4 @@ gpa-team/
 
 *กล่องขออนุญาตแบบตัวเลือก 1 ถึง 4 เด้งครั้งเดียวตอน .venv/bin/pip install pytest*
 
----
-
-← [แลป 6](Lab-6)  ·  [หน้าแรก](Home)  ·  [แลป 8](Lab-8) →
+ก่อนหน้า: [แลป 6](Lab-6)  ·  [หน้าแรก](Home)  ·  ถัดไป: [แลป 8](Lab-8)
