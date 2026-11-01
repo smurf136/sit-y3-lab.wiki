@@ -29,8 +29,8 @@ Function declaration จะติดอยู่กับ AI Studio ข้าม
 
 ## ภาพจริงจากการรัน
 
-![AI Studio (1 พ.ย. 2026) เรียก read_skill พร้อม argument gpa-app ที่ 380 token แล้วเปิดกล่อง Enter a function response รอให้พี่ส่งเล่ม](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/shots/ais-01-function-call.jpg)
+![AI Studio (1 พ.ย. 2026) เรียก read_skill พร้อม argument gpa-app แล้วเปิดกล่อง Enter a function response รอให้พี่ส่งเล่ม](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/shots/ais-01-function-call.jpg)
 
-*AI Studio (1 พ.ย. 2026) เรียก read_skill พร้อม argument gpa-app ที่ 380 token แล้วเปิดกล่อง Enter a function response รอให้พี่ส่งเล่ม*
+*AI Studio (1 พ.ย. 2026) เรียก read_skill พร้อม argument gpa-app แล้วเปิดกล่อง Enter a function response รอให้พี่ส่งเล่ม*
 
 ก่อนหน้า: [แลป 4](Lab-4)  ·  [หน้าแรก](Home)  ·  ถัดไป: [แลป 6](Lab-6)
