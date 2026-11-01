@@ -15,7 +15,7 @@ gpa-team/
 
 ## ขั้นตอน
 
-1. โหลด gpa-team.zip จาก guidebook แตก zip แล้วเปิด Antigravity IDE (ตัวที่ชื่อ Antigravity IDE ไม่ใช่แอป Antigravity ตัวใหญ่) กด Open Folder เลือก gpa-team
+1. โหลด [gpa-team.zip](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/gpa-team.zip) จาก guidebook แตก zip แล้วเปิด Antigravity IDE (ตัวที่ชื่อ Antigravity IDE ไม่ใช่แอป Antigravity ตัวใหญ่) กด Open Folder เลือก gpa-team
 2. กล่อง Do you trust the authors of the files in this folder? กด Yes, I trust the authors กล่องนี้คือ guardrail ตัวแรกที่เจอ ขั้น 5 จะกลับมาพูดถึง
 3. ดูว่ามีแค่ AGENTS.md (กติกาแผ่นเดิม) และ .agents/skills/gpa-app/SKILL.md (เล่มเดิม) แล้วเปิด agent panel ขวามือ เลือก Gemini 3.8 Flash
 4. พิมพ์ประโยคด้านล่าง แล้วปล่อยมือ ไม่ต้องพิมพ์อะไรอีก
