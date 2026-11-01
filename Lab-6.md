@@ -26,7 +26,7 @@
 
 ## ผลที่ถูกต้อง
 
-GPA คำนวณจากการรันจริง gpa.json มีขนาดจริง และมันบอกว่า pytest ยังไม่ได้รัน เพราะกล่องทรายไม่มี pytest
+GPA คำนวณจากการรันจริง gpa.json มีขนาดจริง และมันบอกว่า pytest ยังไม่ได้รัน เพราะ sandbox ไม่มี pytest
 
 ## ถ้าไม่เป็นแบบนั้น
 
@@ -38,8 +38,8 @@ GPA คำนวณจากการรันจริง gpa.json มีขน
 
 ## ภาพจริงจากการรัน
 
-![กล่อง Executable code และ Code execution result ตามด้วยการ์ด Generated File ของไฟล์ที่เขียนในกล่องทราย](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/shots/ais-03-generated-file.jpg)
+![กล่อง Executable code และ Code execution result ตามด้วยการ์ด Generated File ของไฟล์ที่เขียนใน sandbox](https://raw.githubusercontent.com/wiki/smurf136/sit-y3-lab/shots/ais-03-generated-file.jpg)
 
-*กล่อง Executable code และ Code execution result ตามด้วยการ์ด Generated File ของไฟล์ที่เขียนในกล่องทราย*
+*กล่อง Executable code และ Code execution result ตามด้วยการ์ด Generated File ของไฟล์ที่เขียนใน sandbox*
 
 ก่อนหน้า: [แลป 5](Lab-5)  ·  [หน้าแรก](Home)  ·  ถัดไป: [แลป 7](Lab-7)
