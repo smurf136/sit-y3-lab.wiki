@@ -1,4 +1,4 @@
-# Guidebook: Agent, Skill, Harness
+# Guidebook: AI Agent for Developer
 
 ประกอบ AI ทีละชิ้น จนมันทำงานแทนเราได้ และเราคุมมันได้
 
@@ -34,4 +34,4 @@
 - [แลป 8: ดูมันลบโดยไม่ถาม แล้วตั้งเบรกเอง](Lab-8)  ·  Antigravity IDE · ราว 3 นาที
 - [แลป 9: ตกลงกันก่อนลงมือ: ให้มันเขียนแผนมาให้อ่านก่อนแตะ code](Lab-9)  ·  Antigravity IDE · ราว 1 นาที
 
-บทเรียนหน้าเดียวและสไลด์: ขอลิงก์จากผู้สอน  ·  Agent, Skill, Harness  ·  SIT KMUTT ปี 3  ·  Innovasive
+บทเรียนหน้าเดียวและสไลด์: ขอลิงก์จากผู้สอน  ·  AI Agent for Developer  ·  SIT KMUTT ปี 3  ·  Innovasive
